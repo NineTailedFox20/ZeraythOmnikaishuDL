@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spotify Pro | Playlists</title>
+  <link rel="stylesheet" href="/style.css" />
+  <script type="module" src="/main.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">Spotify Pro</span>
+        <h1>Conecte sua conta Spotify e explore suas playlists oficiais</h1>
+        <p>Um painel profissional para navegar suas playlists, capas e prévias de áudio com a API oficial.</p>
+        <div class="hero-actions">
+          <button id="loginButton" class="button button-primary">Entrar com Spotify</button>
+          <button id="refreshButton" class="button button-secondary hidden">Atualizar</button>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=900&q=80" alt="Música" />
+      </div>
+    </header>
+
+    <main class="content">
+      <section id="statusPanel" class="status-panel hidden">
+        <div class="profile-card">
+          <img id="profileAvatar" alt="Avatar Spotify" class="avatar" />
+          <div class="profile-copy">
+            <p class="label">Conectado como</p>
+            <h2 id="profileName">Usuário Spotify</h2>
+            <p id="profileEmail" class="muted"></p>
+          </div>
+          <button id="logoutButton" class="button button-secondary small">Sair</button>
+        </div>
+      </section>
+
+      <section id="playlistSection" class="playlist-section hidden">
+        <div class="section-header">
+          <div>
+            <h2>Minhas playlists</h2>
+            <p>Selecione uma playlist para ver detalhes e prévias de áudio.</p>
+          </div>
+        </div>
+        <div id="playlistGrid" class="playlist-grid"></div>
+      </section>
+
+      <section id="tracksSection" class="tracks-section hidden">
+        <div class="section-header">
+          <div>
+            <h2 id="tracksTitle">Faixas</h2>
+            <p id="playlistDescription" class="muted"></p>
+          </div>
+          <button id="backToPlaylists" class="button button-secondary small">Voltar às playlists</button>
+        </div>
+        <div id="tracksList" class="tracks-list"></div>
+      </section>
+
+      <section id="errorSection" class="error-section hidden">
+        <div class="error-box">
+          <strong>Algo deu errado</strong>
+          <p id="errorMessage"></p>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
